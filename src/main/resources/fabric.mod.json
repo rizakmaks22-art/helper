@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "modes_helper",
+  "version": "1.0.0",
+  "name": "Modes Helper",
+  "description": "Client-side toggle modes: totem on swap key, crit hint, elytra-mace.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.helper.HelperClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~26.2", "fabric-api": "*" }
+}
